@@ -256,3 +256,4 @@ h1,h2,h3,.lead,.sub,.dish p,.feat p,.card p,.take>p,.half h3,.ticket-name{word-b
 @media (max-width:760px){.chips[data-group="don"] button{flex:1 1 auto;font-size:15.5px}}
 .half li{white-space:nowrap}
 @media (max-width:760px){.bar{background:#0d0a08}}
+.kicker{background:rgba(20,16,13,.62);padding:4px 12px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
