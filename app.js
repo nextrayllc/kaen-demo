@@ -18,7 +18,7 @@
     const update = () => {
       const m = sel('men'), d = sel('don');
       const p = +m.dataset.p + (oo.checked ? 150 : 0);
-      name.textContent = `${m.dataset.v} ＋ ${d.dataset.v}${oo.checked ? '（大盛）' : ''}`;
+      name.innerHTML = `<span class="ph">${m.dataset.v}</span> ＋ <span class="ph">${d.dataset.v}${oo.checked ? '（大盛）' : ''}</span>`;
       price.textContent = p.toLocaleString('ja-JP');
       price.classList.remove('pop'); void price.offsetWidth; price.classList.add('pop');
     };
